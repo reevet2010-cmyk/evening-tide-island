@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1b2530">
+  <title>晚汐岛 · Evening Tide</title>
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <main id="experience">
+    <div id="viewport" aria-label="晚汐岛三维场景"></div>
+    <header class="title-block">
+      <span class="wordmark">EVENING TIDE</span>
+      <h1>晚汐岛</h1>
+      <p id="view-label">从海上俯瞰小岛</p>
+    </header>
+    <div class="upper-actions">
+      <select id="camera-angle" aria-label="俯瞰相机角度">
+        <option value="free" hidden>自由视角</option>
+        <option value="bay" selected>海湾斜看</option>
+        <option value="cape">从岬角看</option>
+        <option value="top">全岛顶视</option>
+      </select>
+      <div class="view-switch" role="group" aria-label="视角">
+        <button id="orbit" type="button" aria-pressed="true">俯瞰</button>
+        <button id="walk" type="button" aria-pressed="false">步行</button>
+      </div>
+      <button id="sound" type="button" class="sound-toggle" aria-label="环境声音" aria-pressed="false">
+        <span aria-hidden="true">♫</span><span id="sound-label">声音关</span>
+      </button>
+      <p id="sound-status" role="status" hidden></p>
+    </div>
+    <div id="daylight" class="daylight" role="group" aria-label="岛上时间">
+      <button type="button" data-period="dawn" aria-pressed="false">清晨</button>
+      <button type="button" data-period="morning" aria-pressed="true">上午</button>
+      <button type="button" data-period="afternoon" aria-pressed="false">下午</button>
+      <button type="button" data-period="dusk" aria-pressed="false">傍晚</button>
+      <output id="scene-time" aria-label="当前岛上时间">10:00</output>
+    </div>
+    <div class="lower">
+      <section class="route" aria-label="岛上地点">
+        <div class="route-heading">
+          <span>岛上步道</span><span id="route-duration">约 4 分钟</span>
+        </div>
+        <nav aria-label="到达地点">
+          <button type="button" data-stop="0" aria-current="location"><i></i>木码头</button>
+          <button type="button" data-stop="1"><i></i>玻璃花房</button>
+          <button type="button" data-stop="2"><i></i>观海亭</button>
+          <button type="button" data-place="swing"><i></i>樱花秋千</button>
+          <button type="button" data-place="pool"><i></i>海景泳池</button>
+          <button type="button" data-place="palms"><i></i>椰林沙湾</button>
+        </nav>
+      </section>
+      <div class="controls">
+        <p id="hint">拖动旋转 · 滚轮缩放</p>
+        <button id="swing-push" type="button" hidden>轻推秋千</button>
+        <button id="follow" class="primary" type="button">沿步道散步 <span aria-hidden="true">↗</span></button>
+      </div>
+    </div>
+    <div id="movement" aria-label="移动方向" hidden>
+      <button type="button" data-key="KeyW" aria-label="前进">↑</button>
+      <button type="button" data-key="KeyA" aria-label="向左">←</button>
+      <button type="button" data-key="KeyS" aria-label="后退">↓</button>
+      <button type="button" data-key="KeyD" aria-label="向右">→</button>
+    </div>
+    <div id="loading" role="status"><span>小岛正在亮灯…</span></div>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

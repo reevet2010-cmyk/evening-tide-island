@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#152c3a">
+  <link rel="icon" href="data:,">
+  <title>秋汐群岛 · 晚汐岛</title>
+</head>
+<body>
+  <main id="autumn">
+    <div id="scene"></div>
+    <header><h1>秋汐群岛</h1><button id="home" title="恢复参考图视角">全景</button></header>
+    <div id="loading" role="status">正在载入群岛…</div>
+    <div class="tools" aria-label="场景工具">
+      <select id="visit" aria-label="选择观景位置">
+        <option value="">选择观景位置</option><option value="strand-view">前滩与石阶近景</option><option value="cliff-view">灯塔礁壁近景</option><option value="rock-face">潮间带岩层特写</option>
+        <option value="harbour">港口木桥</option><option value="lighthouse">灯塔花园</option><option value="villa">蓝顶别墅</option>
+        <option value="pool">海景泳池</option><option value="camp">帐篷营地</option><option value="reservoir">月牙岛水厂</option><option value="chapel">海湾餐厅</option>
+        <option value="barn">红屋牧场</option><option value="cafe">林间咖啡座</option><option value="cinema">露天影院</option><option value="pavilion">海滨凉亭</option>
+        <option value="energy">海岬风站</option><option value="crescent-villa">月牙岛宅邸</option><option value="garden">花园观景亭</option>
+      </select>
+      <select id="time" aria-label="岛上时间"><option value="dusk">傍晚</option><option value="morning">上午</option><option value="afternoon">下午</option><option value="dawn">清晨</option></select>
+      <button id="sound" aria-pressed="false"><span id="sound-label">声音关</span></button>
+      <button id="walk" aria-pressed="false">步行</button>
+      <button id="hide" title="隐藏操作栏，按 Esc 恢复" aria-label="隐藏操作栏">⛶</button>
+    </div>
+    <button id="show" hidden aria-label="显示操作栏" title="显示操作栏">⛶</button>
+    <div id="steps" hidden><button data-step="w" aria-label="前进">↑</button><button data-step="a" aria-label="左移">←</button><button data-step="s" aria-label="后退">↓</button><button data-step="d" aria-label="右移">→</button></div>
+    <span id="sound-status" role="status" hidden></span>
+  </main>
+  <script type="module" src="/src/autumn.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+node_modules/
+dist/
+*.blend1
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+
+# Retired reference composites and local render iterations.
+/public/textures/autumn-sunset-sky.jpg
+/public/textures/autumn-water-radiance.jpg
+/previews/*
+!/previews/autumn-browser-overview.jpg
+!/previews/autumn-sky-four-directions.jpg
+!/previews/bay-overview.png
